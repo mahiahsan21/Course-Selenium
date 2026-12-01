@@ -1,0 +1,170 @@
+Current URL: https://ecmv6.robo2mation.com/dashboard/
+Page Title: ECM V6
+Page Text: 1
+
+
+
+
+
+
+
+
+
+
+MAHIUL
+
+
+Pending Requests
+1
+Overdue Requests
+0
+Query Requests
+0
+Unclaimed
+0
+My Participated
+43
+Initiated vs My Participated
+Process
+55
+55
+2121
+2222
+Initiated
+My Participated
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+0
+10
+20
+30
+New Application
+Mahi_Test_Intern
+Task Summary
+Graphical overview of your participated applications
+Open Requests
+Approved Requests
+Rejected Requests
+Queries
+Re-Check
+Monthly Task Statistics
+Participated tasks Before Risk vs Within Risk vs Overdue
+Before Risk
+Within Risk
+Overdue Risk
+Jan
+Feb
+Mar
+Apr
+May
+Jun
+Jul
+Aug
+Sep
+Oct
+Nov
+Dec
+0
+20
+40
+18
+Pending Documents
+127
+Checked Out Documents
+1450
+Archived Documents
+0
+Documents Shared By Me
+252
+Documents Shared With Me
+0
+Expirable Documents
+Drop Your File Here!
+
+
+
+You can attach multiple files, maximum 100 MB for each file
+Allowed file formats: PDF, PNG, JPG, JPEG, SVG, GIF, MP3, MP4, DOC, DOCX, XLS, XLSX, CSV, PPT, PPTX, MSG, EML, TXT
+
+Next
+Pending
+Document Summary
+Statistical overview of your entire document repository.
+1 FC Test updated: 2 %1 FC Test updated: 2 %
+1 MT Category: 5 %1 MT Category: 5 %
+22Q2: 2 %22Q2: 2 %
+26Q1: 2 %26Q1: 2 %
+Bulk Upload 3: 5 %Bulk Upload 3: 5 %
+Bulk log: 1 %Bulk log: 1 %
+Managements: 1 %Managements: 1 %
+Shakti Foundation: 76 %Shakti Foundation: 76 %
+Training Materials: 0 %Training Materials: 0 %
+V3 Category: 0 %V3 Category: 0 %
+Without Checker: 0 %Without Checker: 0 %
+815
+Document Types
+69856
+Documents
+My Documents
+1 FC Test updated
+1 MT Category
+1OCR
+22Q2
+22q25
+23Q1
+23Q1 Training
+24Q1
+26Q1
+27Q1 2
+3274678324
+abcdef
+ABC New
+Akij Group
+A Parent Category
+A Parent DocType
+Artisan
+Asgar Ali Hospital
+Asrotex Group
+BCB 2
+Budget Plans
+bulk files
+Bulk log
+Bulk Upload 3
+Bulk Upload 4
+BULK UPLOAD TEST
+Check File Icons
+check improvement
+Chelsea
+Citizens Bank
+City Group
+Compliance Reports
+Contracts and Agreements
+COPY PASTE CATEGORY
+Cythonize Cat
+DBBL
+delte cat
+DFL
+DFL 2
+DMS CHECK
+DOC 1
+Document OCR
+DropDown
+EBL
+ECM V3
+edge
+England
+Evercare
+Expo
+Expo 2
+Expo 3
+Expo 5
